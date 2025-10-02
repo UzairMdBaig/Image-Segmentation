@@ -67,7 +67,7 @@ docker-compose up --build
 
 **3. Access the frontend**
 ```bash
-👉 http://localhost:90
+👉 http://localhost:40
 ```
 
 ---
