@@ -1,0 +1,12 @@
+services:
+  backend:
+    build: ./API
+    container_name: API_is
+
+  frontend:
+    build: ./frontend
+    container_name: frontend_is
+    ports:
+    - "40:40"
+    depends_on:
+      - backend

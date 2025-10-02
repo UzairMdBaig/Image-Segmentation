@@ -1,0 +1,6 @@
+isenv
+Dockerfile
+.dockerignore
+Image_Segmentation.ipynb
+.gitignore
+.git
